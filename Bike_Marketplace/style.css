@@ -1,0 +1,52 @@
+/* style.css - RideMarket Custom Styles */
+body {
+  background-color: #f8fafc;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #0f2b3d 0%, #1b4f6e 100%);
+  border-radius: 0 0 2rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2rem rgba(0,0,0,0.1) !important;
+}
+
+.bike-img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+  background-color: #eef2f5;
+}
+
+.badge-condition {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+.btn-sm-custom {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+#imagePreview img {
+  max-height: 150px;
+  border-radius: 12px;
+  margin-top: 8px;
+  border: 1px solid #dee2e6;
+  padding: 5px;
+}
+
+footer {
+  margin-top: 3rem;
+}

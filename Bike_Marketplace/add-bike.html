@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Bike | RideMarket</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-bicycle"></i> RideMarket</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="add-bike.html">Sell Bike</a></li>
+        <li class="nav-item"><a class="nav-link" href="bikes.html">View Bikes</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <div class="card shadow border-0 p-4">
+        <h2 class="text-center fw-bold mb-4"><i class="bi bi-camera-fill"></i> List Your Bike</h2>
+        <form id="bikeForm">
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Bike Name *</label>
+            <input type="text" class="form-control" id="bikeName" placeholder="e.g., Yamaha R15, Honda Activa" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Price (₹) *</label>
+            <input type="number" class="form-control" id="bikePrice" placeholder="e.g., 45000" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Contact Number *</label>
+            <input type="text" class="form-control" id="bikeContact" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Condition</label>
+            <select class="form-select" id="bikeCondition">
+              <option value="New">🚀 New (Mint condition)</option>
+              <option value="Good" selected>👍 Good (Runs well)</option>
+              <option value="Fair">🔧 Fair (Needs minor work)</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Bike Image * (Local only)</label>
+            <input type="file" class="form-control" id="bikeImage" accept="image/jpeg,image/png,image/webp" required>
+            <div class="mt-2" id="imagePreview"></div>
+            <small class="text-muted">Image will be stored locally (Base64). No external upload.</small>
+          </div>
+          <button type="submit" class="btn btn-success w-100 py-2 fw-bold"><i class="bi bi-plus-circle"></i> Add Bike</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
